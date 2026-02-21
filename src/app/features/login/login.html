@@ -1,0 +1,14 @@
+<div class="max-w-md mx-auto mt-10 p-4 border rounded shadow">
+  <h2 class="text-xl font-bold mb-4">Login</h2>
+
+  <input [(ngModel)]="username" placeholder="Usuario" class="w-full p-2 border mb-2">
+  <input [(ngModel)]="password" type="password" placeholder="Password" class="w-full p-2 border mb-2">
+
+  <button (click)="ingresar()" class="bg-blue-600 text-white px-4 py-2 rounded w-full">
+    Ingresar
+  </button>
+
+  <a routerLink="/registro" class="text-blue-600 block mt-3 text-center">
+    Crear cuenta
+  </a>
+</div>

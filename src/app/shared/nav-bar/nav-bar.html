@@ -1,0 +1,32 @@
+<nav class="bg-blue-700 text-white">
+  <div class="max-w-screen-xl mx-auto p-4 flex justify-between items-center">
+
+    <span class="text-xl font-bold">
+      SISTEMA EVALUACIÓN
+    </span>
+
+    <div class="flex gap-4">
+
+      <a routerLink="/login" *ngIf="!isLogged"
+        class="px-3 py-1 rounded hover:bg-blue-900">
+        Login
+      </a>
+
+      <a routerLink="/registro" *ngIf="!isLogged"
+        class="px-3 py-1 rounded hover:bg-blue-900">
+        Registro
+      </a>
+
+      <a routerLink="/staff" *ngIf="isLogged"
+        class="px-3 py-1 rounded bg-white text-blue-700 font-semibold">
+        Staff
+      </a>
+
+      <button *ngIf="isLogged" (click)="logout()"
+        class="px-3 py-1 rounded hover:bg-red-600">
+        Salir
+      </button>
+
+    </div>
+  </div>
+</nav>

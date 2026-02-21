@@ -1,0 +1,15 @@
+<h1 class="text-2xl font-bold m-4">STAFF FUTURAMA</h1>
+
+<div class="grid grid-cols-4 gap-4 p-4">
+
+  <div *ngFor="let item of registros" class="border rounded shadow p-2">
+
+    <img [src]="item.images.main" class="w-full h-40 object-cover">
+
+    <div class="mt-2">
+      <p class="font-bold">{{item.name.first}} {{item.name.last}}</p>
+    </div>
+
+  </div>
+
+</div>

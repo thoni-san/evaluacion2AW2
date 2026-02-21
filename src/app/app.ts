@@ -1,13 +1,11 @@
 import { Component } from '@angular/core';
-import { FormularioComponent } from './shared/formulario/formulario';
+import { RouterOutlet } from '@angular/router';
+import { NavBar } from './shared/nav-bar/nav-bar';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [FormularioComponent],
+  imports: [RouterOutlet, NavBar],
   templateUrl: './app.html',
-  styleUrls: ['./app.css']
 })
-export class AppComponent {
-  title = 'evaluacionparcial1';
-}
+export class AppComponent {}
